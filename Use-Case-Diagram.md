@@ -1,2 +1,2 @@
-In evil hangman games we have 2 role actors to play this games, first role is admin(can be only one person in this games) and second role is player(can be more than one persons)
+In evil hangman games we have 2 role actors to play this games, first role is admin(can be only one person in this games) and second role is player(can be more than one persons).Admin input length of word, check word family in the dictionary after checked admin will choose word families which way can make players has run out of guesses.For players only guess until run out of guesses or correctly guesses.  
 
