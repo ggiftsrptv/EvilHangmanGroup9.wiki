@@ -1,2 +1,1 @@
-![](https://github.com/ggiftsrptv/EvilHangmanGroup9/blob/master/UseCase%20Diagram.png)In evil hangman games we have 2 role actors to play this games, first role is admin(can be only one person in this games) and second role is player(can be more than one persons).Admin input length of word, check word family in the dictionary after checked admin will choose word families which way can make players has run out of guesses.For players only guess until run out of guesses or correctly guesses.  
-
+![](https://github.com/ggiftsrptv/EvilHangmanGroup9/blob/master/UseCase%20Diagram0.png)
