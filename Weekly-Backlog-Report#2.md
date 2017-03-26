@@ -1,0 +1,1 @@
+In this week we already have done in every diagram. we prepare to introduce to student CSC105.
