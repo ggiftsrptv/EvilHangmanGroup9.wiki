@@ -1,0 +1,1 @@
+This week is "Songkran" holiday so we do nothing.
