@@ -16,4 +16,4 @@
 | ------------- |:-------------:| ----------:| -----:|
 |Usecase Diagram|19 Mar 2017 |Created in backlog| Siripornthawee|
 |Usecase Diagram|19 Mar 2017 |Moved to Doing| Siripornthawee|
-|Usecase Diagram|19 Mar 2017 |Moved to Doonr| Siripornthawee|
+|Usecase Diagram|19 Mar 2017 |Moved to Done| Siripornthawee|
