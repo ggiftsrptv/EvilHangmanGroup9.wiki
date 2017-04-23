@@ -1,2 +1,1 @@
-In this week we met the 105 student for tell them about the project and describe the solution and show the diagrams to them
-make sure they understand about " Evil Hangman".
+In this week,we edit some diagram which are class diagram and sequence diagram then we prepare ourselves to make sure that we can help CSC105 student to understand the project in the first meeting. The Last, we met the 105 student for tell them about the project and describe the solution and show the diagrams to make they understand about " Evil Hangman".
