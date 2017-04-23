@@ -1,0 +1,1 @@
+In this week we've met 2nd meeting between 105 and 319 student so we talk about the project which process someone misunderstand or which part have issue and find the way to solve it after we've talk we try to plan and set the thing that we must do we still try to move on and when we have some issue we talk in the facebook group.
