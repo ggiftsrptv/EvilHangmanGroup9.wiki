@@ -1,1 +1,1 @@
-in this week, 105 student have some questions to ask 319 student because they don't know how to write the code so we talk in facebook group.
+in this week, we ask 105 student about the process and they have some questions to ask us because they don't know how to write the some part of code so we talk in facebook group.
