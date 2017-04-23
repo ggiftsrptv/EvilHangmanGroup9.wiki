@@ -1,10 +1,8 @@
-In this week, we still have 3 tasks in our product backlogs which are activity diagram, class diagram and sequence diagram
+# Weekly Backlog Report
 
-1. Activity Diagram:
-Show workflow of game Evill Hangman.
 
-2. Class Diagram:
-Show Entity and how that entity relationship of Evill Hangman
 
-3. Sequence Diagram:
-Show interaction between object of class that show in Class Diagram
+| Day	        |Sprint	        |Date        |Add    |Done   | Remain|
+| ------------- |:-------------:| ----------:| -----:| -----:| -----:|
+| 1             |  1            |19 Mar 2017 |  5    |    1   |    4   |
+
