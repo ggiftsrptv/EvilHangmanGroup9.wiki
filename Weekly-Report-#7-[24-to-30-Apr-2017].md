@@ -1,1 +1,1 @@
-Weekly Report #7 [24 to 30 Apr 2017]
+in this week, csc105 student have some question about their project and they asked us in the facebook group. Also, we have an appointment with csc105 student to update their work on Friday 28. From this appointment, we knew that their work is closely to finish soon.
