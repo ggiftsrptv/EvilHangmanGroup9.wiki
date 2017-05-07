@@ -1,0 +1,1 @@
+This week we have done with the  project about "Evil Hangman" some part of our group had a bit change from the beginning of diagrams that we created but our group have function follow the requirements and conditions also following the rules of this game
